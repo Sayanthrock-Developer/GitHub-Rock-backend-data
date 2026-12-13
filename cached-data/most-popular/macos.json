@@ -1,7 +1,7 @@
 {
   "category": "most-popular",
   "platform": "macos",
-  "lastUpdated": "2026-12-12T16:30:58.670089Z",
+  "lastUpdated": "2026-12-13T15:32:17.191096Z",
   "totalCount": 1,
   "repositories": [
     {
@@ -15,8 +15,8 @@
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/openclaw/openclaw",
-      "stargazersCount": 396053,
-      "forksCount": 83159,
+      "stargazersCount": 396100,
+      "forksCount": 83232,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -28,16 +28,16 @@
         "personal"
       ],
       "releasesUrl": "https://api.github.com/repos/openclaw/openclaw/releases{/id}",
-      "updatedAt": "2026-12-12T16:51:04Z",
+      "updatedAt": "2026-12-13T16:00:52Z",
       "createdAt": "2025-11-24T10:16:47Z",
-      "pushedAt": "2026-12-12T16:55:19Z",
-      "downloadCount": 1155075,
-      "openIssuesCount": 10513,
+      "pushedAt": "2026-12-13T16:04:33Z",
+      "downloadCount": 1165505,
+      "openIssuesCount": 10779,
       "archived": false,
       "latestReleaseDate": "2026-12-12T03:48:37Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "popularityScore": 562371
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "popularityScore": 562564
     }
   ]
 }

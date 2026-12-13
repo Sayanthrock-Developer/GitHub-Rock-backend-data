@@ -1,7 +1,7 @@
 {
   "category": "most-popular",
   "platform": "windows",
-  "lastUpdated": "2026-12-12T16:30:58.670089Z",
+  "lastUpdated": "2026-12-13T15:32:17.191096Z",
   "totalCount": 1,
   "repositories": [
     {
@@ -15,8 +15,8 @@
       "description": "A feature-rich command-line audio/video downloader",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/yt-dlp/yt-dlp",
-      "stargazersCount": 214918,
-      "forksCount": 19114,
+      "stargazersCount": 215185,
+      "forksCount": 19136,
       "language": "Python",
       "topics": [
         "cli",
@@ -28,16 +28,16 @@
         "yt-dlp"
       ],
       "releasesUrl": "https://api.github.com/repos/yt-dlp/yt-dlp/releases{/id}",
-      "updatedAt": "2026-12-12T16:44:21Z",
+      "updatedAt": "2026-12-13T15:59:44Z",
       "createdAt": "2020-10-26T04:22:55Z",
-      "pushedAt": "2026-12-12T16:52:09Z",
-      "downloadCount": 253083291,
-      "openIssuesCount": 2750,
+      "pushedAt": "2026-12-13T11:57:05Z",
+      "downloadCount": 253479161,
+      "openIssuesCount": 2740,
       "archived": false,
-      "latestReleaseDate": "2026-12-06T01:09:05Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago",
-      "popularityScore": 253146
+      "latestReleaseDate": "2026-12-13T00:16:44Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "popularityScore": 253457
     }
   ]
 }

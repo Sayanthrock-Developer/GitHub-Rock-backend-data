@@ -13,6 +13,7 @@ import asyncio
 import aiohttp
 import time
 import collections
+import tempfile
 
 _LINK_NEXT_RE = re.compile(r'<([^>]+)>;\s*rel="next"')
 
@@ -91,13 +92,20 @@ BLOCKED_TOPICS = {
 }
 
 
+_BLOCKED_DESC_RE = re.compile(
+    r"(?<![a-z0-9])(?:"
+    + "|".join(re.escape(term) for term in sorted(BLOCKED_TOPICS, key=len, reverse=True))
+    + r")(?![a-z0-9])"
+)
+
+
 def _is_blocked(repo: Dict) -> bool:
     """Return True if the repo's topics or description contain blocked terms."""
     topics = {t.lower() for t in repo.get("topics", [])}
     if topics & BLOCKED_TOPICS:
         return True
     desc = (repo.get("description") or "").lower()
-    return any(term in desc for term in BLOCKED_TOPICS)
+    return _BLOCKED_DESC_RE.search(desc) is not None
 
 
 # ─── Platform definitions ─────────────────────────────────────────────────────
@@ -1232,8 +1240,17 @@ def save_data(category: str, platform: str, repos: List[Dict], timestamp: str):
     cat_dir = os.path.join(CACHE_DIR, category)
     os.makedirs(cat_dir, exist_ok=True)
     path = os.path.join(cat_dir, f"{platform}.json")
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(out, f, indent=2, ensure_ascii=False)
+    fd, tmp_path = tempfile.mkstemp(dir=cat_dir, prefix=f".{platform}.", suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            json.dump(out, f, indent=2, ensure_ascii=False)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp_path, path)
+    except Exception:
+        if os.path.exists(tmp_path):
+            os.unlink(tmp_path)
+        raise
     print(f"  ✓ Saved {len(repos)} repos → {path}")
 
     # Write to Postgres (if DATABASE_URL is set)

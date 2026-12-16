@@ -1,8 +1,8 @@
 {
   "category": "most-popular",
   "platform": "windows",
-  "lastUpdated": "2026-12-13T15:32:17.191096Z",
-  "totalCount": 1,
+  "lastUpdated": "2026-12-16T13:11:05.625402Z",
+  "totalCount": 3,
   "repositories": [
     {
       "id": 307260205,
@@ -15,8 +15,8 @@
       "description": "A feature-rich command-line audio/video downloader",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/yt-dlp/yt-dlp",
-      "stargazersCount": 215185,
-      "forksCount": 19136,
+      "stargazersCount": 215961,
+      "forksCount": 19187,
       "language": "Python",
       "topics": [
         "cli",
@@ -28,16 +28,85 @@
         "yt-dlp"
       ],
       "releasesUrl": "https://api.github.com/repos/yt-dlp/yt-dlp/releases{/id}",
-      "updatedAt": "2026-12-13T15:59:44Z",
+      "updatedAt": "2026-12-16T13:39:22Z",
       "createdAt": "2020-10-26T04:22:55Z",
-      "pushedAt": "2026-12-13T11:57:05Z",
-      "downloadCount": 253479161,
-      "openIssuesCount": 2740,
+      "pushedAt": "2026-12-14T23:53:01Z",
+      "downloadCount": 255085450,
+      "openIssuesCount": 2737,
       "archived": false,
       "latestReleaseDate": "2026-12-13T00:16:44Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "popularityScore": 254335
+    },
+    {
+      "id": 1197021090,
+      "name": "claw-code",
+      "fullName": "ultraworkers/claw-code",
+      "owner": {
+        "login": "ultraworkers",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/272961631?v=4"
+      },
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ultraworkers/claw-code",
+      "stargazersCount": 194440,
+      "forksCount": 106689,
+      "language": "Rust",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/ultraworkers/claw-code/releases{/id}",
+      "updatedAt": "2026-12-16T13:39:36Z",
+      "createdAt": "2026-03-31T08:58:08Z",
+      "pushedAt": "2026-12-16T12:20:30Z",
+      "downloadCount": 10542,
+      "openIssuesCount": 2,
+      "archived": false,
+      "latestReleaseDate": "2026-12-16T12:09:13Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "popularityScore": 253457
+      "popularityScore": 407818
+    },
+    {
+      "id": 658928958,
+      "name": "ollama",
+      "fullName": "ollama/ollama",
+      "owner": {
+        "login": "ollama",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/151674099?v=4"
+      },
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ollama/ollama",
+      "stargazersCount": 190352,
+      "forksCount": 19642,
+      "language": "Go",
+      "topics": [
+        "deepseek",
+        "gemma",
+        "glm",
+        "go",
+        "golang",
+        "gpt-oss",
+        "llama",
+        "llm",
+        "llms",
+        "minimax",
+        "mistral",
+        "muse",
+        "ollama",
+        "qwen"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ollama/ollama/releases{/id}",
+      "updatedAt": "2026-12-16T13:39:05Z",
+      "createdAt": "2023-06-26T19:39:32Z",
+      "pushedAt": "2026-12-16T11:23:09Z",
+      "downloadCount": 119917439,
+      "openIssuesCount": 5208,
+      "archived": false,
+      "latestReleaseDate": "2026-12-05T16:41:42Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "popularityScore": 229636
     }
   ]
 }

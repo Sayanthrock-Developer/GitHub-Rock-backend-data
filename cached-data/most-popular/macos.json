@@ -1,8 +1,8 @@
 {
   "category": "most-popular",
   "platform": "macos",
-  "lastUpdated": "2026-12-13T15:32:17.191096Z",
-  "totalCount": 1,
+  "lastUpdated": "2026-12-16T13:11:05.625402Z",
+  "totalCount": 2,
   "repositories": [
     {
       "id": 1103012935,
@@ -15,8 +15,8 @@
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/openclaw/openclaw",
-      "stargazersCount": 396100,
-      "forksCount": 83232,
+      "stargazersCount": 396295,
+      "forksCount": 83222,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -28,16 +28,58 @@
         "personal"
       ],
       "releasesUrl": "https://api.github.com/repos/openclaw/openclaw/releases{/id}",
-      "updatedAt": "2026-12-13T16:00:52Z",
+      "updatedAt": "2026-12-16T13:27:40Z",
       "createdAt": "2025-11-24T10:16:47Z",
-      "pushedAt": "2026-12-13T16:04:33Z",
-      "downloadCount": 1165505,
-      "openIssuesCount": 10779,
+      "pushedAt": "2026-12-16T13:40:24Z",
+      "downloadCount": 1198447,
+      "openIssuesCount": 10763,
       "archived": false,
-      "latestReleaseDate": "2026-12-12T03:48:37Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "popularityScore": 562564
+      "latestReleaseDate": "2026-12-16T09:43:38Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "popularityScore": 562739
+    },
+    {
+      "id": 658928958,
+      "name": "ollama",
+      "fullName": "ollama/ollama",
+      "owner": {
+        "login": "ollama",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/151674099?v=4"
+      },
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ollama/ollama",
+      "stargazersCount": 190353,
+      "forksCount": 19642,
+      "language": "Go",
+      "topics": [
+        "deepseek",
+        "gemma",
+        "glm",
+        "go",
+        "golang",
+        "gpt-oss",
+        "llama",
+        "llm",
+        "llms",
+        "minimax",
+        "mistral",
+        "muse",
+        "ollama",
+        "qwen"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ollama/ollama/releases{/id}",
+      "updatedAt": "2026-12-16T13:40:09Z",
+      "createdAt": "2023-06-26T19:39:32Z",
+      "pushedAt": "2026-12-16T11:23:09Z",
+      "downloadCount": 119917439,
+      "openIssuesCount": 5208,
+      "archived": false,
+      "latestReleaseDate": "2026-12-05T16:41:42Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "popularityScore": 229637
     }
   ]
 }
